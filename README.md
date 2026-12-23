@@ -12,6 +12,8 @@
 
 This project is an **interactive digital wedding invitation web application** built with React, Vite, TypeScript, and Supabase. Deployed live at [`wedding-invitation-halook.vercel.app`](https://wedding-invitation-halook.vercel.app), it combines a mobile-first **Progressive Web App (PWA)** frontend with real-time RSVP management, Supabase Edge Functions, automated unit/E2E testing, and production-ready Vercel security headers.
 
+![Wedding Invitation Preview](Wedding-Invitation.png)
+
 
 ---
 
@@ -123,7 +125,7 @@ Add `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, and (optionally) `VITE_SENTRY
 
 ## Project Structure
 ```text
-wedding-invitation/
+Wedding-Invitation/
 ├── .github/workflows/       # GitHub Actions CI workflows (lint, audit, test, build)
 ├── public/                  # Static public assets
 ├── src/                     # React + TypeScript source code & Supabase SQL setup
@@ -138,6 +140,14 @@ wedding-invitation/
 ├── vercel.json              # Vercel routing and security headers
 ├── send-email.js            # Email notification helper script
 ├── whatsapp_bot.py          # WhatsApp notification helper script
+├── .gitignore               # Git ignore rules
+├── CHANGELOG.md             # Project changelog
+├── LICENSE                  # License file
+├── Wedding-Invitation.png   # Project preview image
+├── tsconfig.json            # TypeScript configuration
+├── package-lock.json        # Locked dependency tree
+├── postcss.config.js        # PostCSS configuration
+├── vitest.setup.js          # Vitest test setup
 └── README.md                # Project documentation
 ```
 
@@ -195,7 +205,7 @@ git push origin feature/invitation-improvement
 - Email: [halukcansarioz19@gmail.com](mailto:halukcansarioz19@gmail.com)
 - LinkedIn: [Haluk Can Sarıöz](https://www.linkedin.com/in/halukcansarioz)
 
-**Project Link:** [https://github.com/halukcansarioz/wedding-invitation](https://github.com/halukcansarioz/wedding-invitation)
+**Project Link:** [https://github.com/halukcansarioz/Wedding-Invitation](https://github.com/halukcansarioz/Wedding-Invitation)
 
 ---
 
